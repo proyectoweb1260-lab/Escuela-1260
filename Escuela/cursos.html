@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="es">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <link rel="stylesheet" href="style.css">
+    <title>Cursos & Horarios — Escuela 1260</title>
+</head>
+<body>
+    <header class="header">
+    <div class="container header__content">
+        <a href="index.html" class="header__logo">
+        <img src="Imagen de WhatsApp 2025-11-18 a las 23.53.33_109e113e.jpg" alt="Escuela 1260">
+        <span>Escuela Nº 1260</span>
+    </a>
+    <nav class="nav">
+        <ul class="nav__list">
+            <li><a href="index.html" class="nav__link">Inicio</a></li>
+            <li><a href="cursos.html" class="nav__link active">Cursos</a></li>
+            <li><a href="biblioteca.html" class="nav__link">Biblioteca</a></li>
+        </ul>
+        <button class="nav__toggle" id="navToggle" aria-label="Menú móvil">☰</button>
+    </nav>
+    </div>
+</header>
+<main class="container page">
+    <section class="card">
+    <h1 class="title">Cursos y Horarios</h1>
+    <p class="note">A continuación se listan los cursos del nivel primario. Los horarios pueden modificarse durante el ciclo lectivo y se actualizan desde el panel administrativo.</p>
+
+    <div class="table-wrapper">
+        <table class="table">
+        <thead>
+            <tr>
+            <th>Curso</th>
+            <th>Turno</th>
+            <th>Horario</th>
+            <th>Observaciones</th>
+        </tr>
+        </thead>
+        <tbody>
+            <tr><td>1° A</td><td></td><td>7:30 — 12:00</td><td></td></tr>
+            <tr><td>1° B</td><td></td><td>7:30 — 12:00</td><td></td></tr>
+            <tr><td>2° A</td><td></td><td>7:30 — 12:00</td><td></td></tr>
+            <tr><td>2° B</td><td></td><td>7:30 — 12:00</td><td></td></tr>
+            <tr><td>3° A</td><td></td><td>7:30 — 12:00</td><td></td></tr>
+            <tr><td>3° B</td><td></td><td>7:30 — 12:00</td><td></td></tr>
+            <tr><td>4° A</td><td></td><td>7:30 — 12:30</td><td></td></tr>
+            <tr><td>4° B</td><td></td><td>7:30 — 12:30</td><td></td></tr>
+            <tr><td>5° A</td><td></td><td>7:30 — 12:30</td><td></td></tr>
+            <tr><td>5° B</td><td></td><td>7:30 — 12:30</td><td></td></tr>
+            <tr><td>6° A</td><td></td><td>7:30 — 13:00</td><td></td></tr>
+            <tr><td>6° B</td><td></td><td>7:30 — 13:00</td><td></td></tr>
+            <tr><td>7° A</td><td></td><td>7:30 — 13:00</td><td>Curso egresado</td></tr>
+            <tr><td>7° B</td><td></td><td>7:30 — 13:00</td><td>Curso egresado</td></tr>
+        </tbody>
+    </table>
+    </div>
+
+    <h2 class="subtitle">Jornada extendida & talleres</h2>
+    <p class="note">Actividades escolares y talleres de 13:30 a 17:00, incluyendo arte, deportes, lectura y apoyo escolar. Consultar disponibilidad actual en secretaría.
+    </p>
+</section>
+</main>
+<footer class="site-footer">
+    <div class="footer-grid">
+
+    <div class="footer-col">
+        <h3>Escuela N.º 1260</h3>
+        <p>
+        “Valentín Teodoro Antoniutti”<br>
+        Departamento Constitución — Santa Fe
+    </p>
+    <p class="footer-small">
+        Institución pública — Nivel Primario
+    </p>
+    </div>
+
+    <div class="footer-col">
+        <h3>Enlaces rápidos</h3>
+        <ul>
+        <li><a href="index.html">Inicio</a></li>
+        <li><a href="cursos.html">Cursos & Horarios</a></li>
+        <li><a href="biblioteca.html">Biblioteca & Recursos</a></li>
+    </ul>
+    </div>
+
+    <div class="footer-col">
+    <h3>Contacto</h3>
+    <p>03400 49 9089</p>
+    <p> secretariaescuela1260@gmail.com</p>
+    <p> Chubut s/n, Villa Constitución</p>
+    </div>
+</div>
+</footer>
+
+
+<script>
+const toggle = document.getElementById("navToggle");
+const list = document.querySelector(".nav__list");
+toggle.addEventListener("click", () => list.classList.toggle("show"));
+</script>
+</body>
+</html>
